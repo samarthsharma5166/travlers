@@ -1,0 +1,32 @@
+export const navLinks = [
+    {
+        id:1,
+        url:"#",
+        text:"Home"
+    },
+    {
+        id:2,
+        url:"#",
+        text:"About"
+    },
+    {
+        id:3,
+        url:"#",
+        text:"Destination"
+    },
+    {
+        id:4,
+        url:"#",
+        text:"Blog"
+    },
+    {
+        id:5,
+        url:"#",
+        text:"Dashboard"
+    },
+    {
+        id:6,
+        url:"#",
+        text:"Contact"
+    },
+]
